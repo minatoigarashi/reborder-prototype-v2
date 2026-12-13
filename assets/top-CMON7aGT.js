@@ -7,15 +7,15 @@
       <a class="site-header__logo" href="${Wc}" aria-label="RE:BORDER トップへ">${Vc()}</a>
       <nav class="site-nav" aria-label="メインメニュー">
         <div class="site-nav__links">${t}</div>
-        <a class="btn btn--primary btn--small btn--pill" href="${Wc}#owners">空き家のご相談</a>
+        <a class="btn btn--primary btn--small btn--pill" href="${Wc}#owners">話してみる</a>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu"><span>MENU</span><span class="menu-button__bars"></span></button>
       </nav>
-    </div>`;let n=document.createElement(`div`);n.className=`mobile-menu`,n.id=`mobile-menu`,n.innerHTML=`${Zc().map(([,e,t])=>`<a class="mobile-menu__link" href="${e}">${t}</a>`).join(``)}<a class="btn btn--primary" href="${Wc}#owners">空き家のご相談 ${Kc}</a>`,e.after(n);let r=e.querySelector(`.menu-button`),i=e=>{document.body.classList.toggle(`menu-open`,e),r.setAttribute(`aria-expanded`,String(e)),e?qc?.stop():qc?.start()};r.addEventListener(`click`,()=>i(!document.body.classList.contains(`menu-open`))),n.addEventListener(`click`,e=>{e.target.closest(`a`)&&i(!1)})}function $c(){let e=document.querySelector(`[data-site-footer]`);e&&(e.className=`site-footer`,e.innerHTML=`<div class="container">
+    </div>`;let n=document.createElement(`div`);n.className=`mobile-menu`,n.id=`mobile-menu`,n.innerHTML=`${Zc().map(([,e,t])=>`<a class="mobile-menu__link" href="${e}">${t}</a>`).join(``)}<a class="btn btn--primary" href="${Wc}#owners">話してみる ${Kc}</a>`,e.after(n);let r=e.querySelector(`.menu-button`),i=e=>{document.body.classList.toggle(`menu-open`,e),r.setAttribute(`aria-expanded`,String(e)),e?qc?.stop():qc?.start()};r.addEventListener(`click`,()=>i(!document.body.classList.contains(`menu-open`))),n.addEventListener(`click`,e=>{e.target.closest(`a`)&&i(!1)})}function $c(){let e=document.querySelector(`[data-site-footer]`);e&&(e.className=`site-footer`,e.innerHTML=`<div class="container">
       <div class="site-footer__top">
         <p class="site-footer__company">合同会社BorderXの理念を受け継ぐ空き家再生ブランド</p>
         <nav class="site-footer__nav" aria-label="フッターメニュー">
           <div><a href="${Wc}projects/">プロジェクト</a><a href="${Wc}about/">私たちについて</a><a href="${Wc}#message">メッセージ</a></div>
-          <div><a href="${Wc}#owners">空き家のご相談</a></div>
+          <div><a href="${Wc}#owners">話してみる</a></div>
           <div><a href="#" aria-disabled="true">プライバシーポリシー</a></div>
         </nav>
       </div>
