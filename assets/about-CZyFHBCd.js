@@ -1,0 +1,1 @@
+import{m as e,n as t,p as n,r,s as i}from"./top-BMTMD6gM.js";/* empty css              */import{n as a,t as o}from"./values-Be9O7y2P.js";r(),document.querySelectorAll(`[data-mark]`).forEach(t=>t.innerHTML=e(t.dataset.mark)),document.querySelectorAll(`[data-logo-vertical]`).forEach(e=>e.innerHTML=n({label:`RE:BORDER のロゴ`})),o(),a(),t(),i();
